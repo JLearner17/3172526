@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greater</title>
+</head>
+<body>
+    <header>
+        <h1 class="text-center mt-3">Greater number</h1>
+    </header>
+    <hr>
+    <div class="container" id="container">
+        <div class="row" id="row">
+            <div class="col" id="col">
+                <div class="mb-3">
+                    <label for="numberOne" class="form-label">Number one</label>
+                    <input type="number" class="form-control" id="numberOne">
+                </div>
+                <div class="mb-3">
+                    <label for="numberTwo" class="form-label">Number two</label>
+                    <input type="number" class="form-control" id="numberTwo">
+                </div>
+				<div id="result" class="alert alert-primary" role="alert"></div>
+				<button id="btn" class="btn btn-primary" onClick="operation()"u>Calcular</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/greater.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <title>Age</title>
+</head>
+<body>
+    <header>
+        <h1 class="text-center">Age Calculator</h1>
+    </header>
+    <div class="container" id="container">
+        <div class="row" id="row">
+            <div class="col" id="col">
+                <div class="mb-3">
+                    <label for="actualYear" class="form-label">Actual year</label>
+                    <input type="number" class="form-control" id="actualYear" placeholder="Actual year">
+                </div>
+                <div class="mb-3">
+                    <label for="birth" class="form-label">Birth</label>
+                    <input type="number" class="form-control" id="birth" placeholder="Birth">
+                </div>
+				<div id="result" class="alert alert-primary" role="alert"></div>
+				<button id="btn" class="btn btn-primary" onClick="operation()">Calcular</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/age.js"></script>
+</body>
+</html>

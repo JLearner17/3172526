@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <title>Over age</title>
+</head>
+<body>
+	<header class="text-center">
+		<h1>Over age</h1>
+	</header>
+    <div class="container" id="container">
+		<div id="row" class="row">
+            <div id="col" class="col">
+				<div class="mb-3">
+					<label for="ageOne" class="form-label">Person one</label>
+					<input type="number" class="form-control" id="ageOne" placeholder="Enter an age">
+				</div>
+				<div class="mb-3">
+					<label for="ageTwo" class="form-label">Person two</label>
+					<input type="number" class="form-control" id="ageTwo" placeholder="Enter an age">
+				</div>
+				<div class="mb-3">
+					<label for="ageThree" class="form-label">Person three</label>
+					<input type="number" class="form-control" id="ageThree" placeholder="Enter an age">
+				</div>
+				<div id="result" class="alert alert-primary" role="alert"></div>
+				<button id="btn" class="btn btn-primary" onClick="operation()">Calcular</button>
+            </div>
+    </div>
+    <script src="js/older.js"></script>
+</body>
+</html>

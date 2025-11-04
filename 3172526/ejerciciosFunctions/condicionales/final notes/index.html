@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Porcent</title>
+</head>
+<body>
+	<header>
+		<h1 class="text-center mt-2">Average weighted calculator</h1>
+	</header>
+	<hr>
+	<div class="container" id="container">
+		<div class="row" id="row">
+			<div class="col" id="col">
+				<div class="mb-3">
+					<label for="mass" class="form-label">Grade One</label>
+					<input type="number" class="form-control" id="gradeOne" placeholder="Enter a grade">
+				</div>
+				<div class="mb-3">
+					<label for="acceleration" class="form-label">Grade Two</label>
+					<input type="number" class="form-control" id="gradeTwo" placeholder="Enter a grade">
+				</div>
+                <div class="mb-3">
+                    <label for="acceleration" class="form-label">Grade Three</label>
+					<input type="number" class="form-control" id="gradeThree" placeholder="Enter a grade">
+                </div>
+				<div id="result" class="alert alert-primary" role="alert">Result:</div>
+				<button id="btn" class="btn btn-primary" onClick="operation()"u>Calcular</button>
+			</div>
+			</div>
+		</div>
+	</div>
+	<script src="js/finalNotes.js"></script>
+</body>
+</html>

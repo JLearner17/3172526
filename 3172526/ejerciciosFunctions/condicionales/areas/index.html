@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <title>Areas</title>
+</head>
+
+<body>
+    <header class="text-center">
+        <h1>Area calculator</h1>
+    </header>
+    <hr>
+    <div class="container" id="container">
+        <div class="row" id="row">
+            <div class="col" id="col">
+                <div class="mb-3">
+                    <label for="sideOne" class="form-label">Side one</label>
+                    <input type="number" class="form-control" id="sideOne" placeholder="Enter a side">
+                </div>
+                <div class="mb-3">
+                    <label for="sideTwo" class="form-label">Side two</label>
+                    <input type="number" class="form-control" id="sideTwo" placeholder="Enter a side">
+                </div>
+                <div class="mb-3">
+                    <label for="sideThree" class="form-label">Side three</label>
+                    <input type="number" class="form-control" id="sideThree" placeholder="Enter a side">
+                </div>
+				<div id="result" class="alert alert-primary" role="alert"></div>
+				<button id="btn" class="btn btn-primary" onClick="operation()">Calcular</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/areas.js"></script>
+</body>
+</html>

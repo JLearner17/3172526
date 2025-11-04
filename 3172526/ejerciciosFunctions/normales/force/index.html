@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<link rel="stylesheet" href="/ejerciciosFunctions/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+	<title>Force</title>
+</head>
+<body>
+	<header class="text-center">
+		<h1>Force calculation</h1>
+	</header>
+	<hr>
+	<div class="container" id="container">
+		<div id="row" class="row">
+			<div id="col" class="col">
+				<div class="mb-3">
+					<label for="mass" class="form-label">Mass</label>
+					<input type="number" class="form-control" id="mass" placeholder="Enter a mass">
+				</div>
+				<div class="mb-3">
+					<label for="acceleration" class="form-label">Acceleration</label>
+					<input type="number" class="form-control" id="acceleration" placeholder="Enter an acceleration">
+				</div>
+				<div id="result" class="alert alert-primary" role="alert">Result:</div>
+				<button id="btn" class="btn btn-primary" onClick="operation()">Calcular</button>
+			</div>
+		</div>
+	</div>
+	<script src="js/force.js"></script>
+</body>
+</html>

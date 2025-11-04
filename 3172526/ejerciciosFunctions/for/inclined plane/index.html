@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>    
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+    <title>inclined-plane-for</title>
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="row" id="row">
+            <div class="col" id="col">
+                <div class="mb-3">
+                    <label for="mass" class="form-label">Object mass</label>
+                    <input type="number" class="form-control" id="mass" placeholder="Enter object mass">
+                </div>
+                <div class="mb-3">
+                    <label for="startAngle" class="form-label">Start Angle</label>
+                    <input type="number" class="form-control" id="startAngle" placeholder="Enter start angle">
+                </div>
+                <div class="mb-3">
+                    <label for="endAngle" class="form-label">End Angle</label>
+                    <input type="number" class="form-control" id="endAngle" placeholder="Enter end angle">
+                </div>
+                <div class="mb-3">
+                    <label for="step" class="form-label">Angle Step</label>
+                    <input type="number" class="form-control" id="step" placeholder="Angle increase per step">
+                </div>
+                <div class="alert alert-primary" id="alert" role="alert"></div>
+                <button id="btn" class="btn btn-primary" onclick="calcInclinedForce()">Calculate Forces</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/inclinedPlane.js"></script>
+</body>
+</html>

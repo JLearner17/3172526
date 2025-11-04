@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weight - Reaction</title>
+  <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+</head>
+<body>
+  <div class="container mt-4">
+    <h2 class="mb-3">Weight - Reaction</h2>
+    <div class="mb-3">
+      <label for="mass" class="form-label">Mass (kg)</label>
+      <input type="number" id="mass" class="form-control" placeholder="Enter mass in kg">
+    </div>
+
+    <div class="mb-3">
+      <label for="planet" class="form-label">Select Planet</label>
+      <select id="planet" class="form-select">
+        <option value="1">Earth</option>
+        <option value="2">Mars</option>
+        <option value="3">Jupiter</option>
+      </select>
+    </div>
+
+    <div class="mb-3" id="newMasses"></div>
+
+    <div class="alert alert-primary" id="alert" role="alert"></div>
+
+    <button id="btn" class="btn btn-primary" onclick="readMass()">Calculate Weight</button>
+  </div>
+
+  <script src="js/weight.js"></script>
+</body>
+</html>

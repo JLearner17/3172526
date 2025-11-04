@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <title>Work</title>
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="row" id="row">
+            <div class="col" id="col">
+                <div class="mb-3">
+                    <label for="force" class="form-label">Force</label>
+                    <input type="number" class="form-control" id="force">
+                </div>
+                <div class="mb-3">
+                    <label for="distance" class="form-label">Distances</label>
+                    <input type="number" class="form-control" id="distance">
+                </div>
+                <div class="mb-3" id="newDistance"></div>
+                <div class="alert alert-primary" id="alert" role="alert"></div>
+                <button id="btn" class="btn btn-primary" onclick="readDistance()">Leer distance</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/work.js"></script>
+</body>
+</html>

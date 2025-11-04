@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>    
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+    <title>tension-for</title>
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="row" id="row">
+            <div class="col" id="col">
+                <div class="mb-3">
+                    <label for="calcs" class="form-label">Calculations</label>
+                    <input type="number" class="form-control" id="calcs" placeholder="Total calculations">
+                </div>
+                <div class="mb-3" id="newMass"></div>
+                <div class="alert alert-primary" id="alert" role="alert"></div>
+                <button id="btn" class="btn btn-primary" onclick="inputCreator()">Total calcs</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/tension.js"></script>
+</body>
+</html>

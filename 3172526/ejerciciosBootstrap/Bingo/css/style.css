@@ -1,0 +1,13 @@
+
+
+.border-own {
+    border: 1px solid black;
+}
+
+thead>tr>th {
+    border: 1px solid black;
+}
+
+tbody>tr>td {
+    border: 1px solid black;
+}

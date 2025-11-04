@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <title>Free fall</title>
+</head>
+<body>
+	<header class="text-center">
+		<h1>Free fall</h1>
+	</header>
+	<hr>
+	<div class="container" id="container">
+		<div id="row" class="row">
+			<div id="col" class="col">
+				<div class="mb-3">
+					<div>
+						<h2>Force one</h2>
+						<label for="massOne" class="form-label">Mass</label>
+						<input type="number" class="form-control" id="massOne" placeholder="Enter a mass">
+					</div>
+				</div>
+				<div class="mb-3">
+						<label for="accelerationOne" class="form-label">Acceleration</label>
+						<input type="number" class="form-control" id="accelerationOne" placeholder="Enter an acceleration">
+				</div>
+				<div class="mb-3">
+					<div>
+						<h2>Force two</h2>
+						<label for="massTwo" class="form-label">Mass</label>
+						<input type="number" class="form-control" id="massTwo" placeholder="Enter a mass">
+					</div>
+				</div>
+				<div class="mb-3">
+					<label for="accelerationTwo" class="form-label">Acceleration</label>
+					<input type="number" class="form-control" id="accelerationTwo" placeholder="Enter an acceleration">
+				</div>
+				<div id="result" class="alert alert-primary" role="alert">Result:</div>
+				<button id="btn" class="btn btn-primary" onClick="operation()">Calcular</button>
+			</div>
+		</div>
+	</div>
+    <script src="js/freefall.js"></script>
+</body>
+</html>

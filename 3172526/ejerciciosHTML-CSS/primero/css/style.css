@@ -1,0 +1,28 @@
+/* Mi primer css
+Autor: Julian
+Fecha: 02 oct 2025*/
+
+body {
+    font-family: Tahoma;
+}
+
+a {
+    font-size: 120%;
+    text-decoration: none;
+}
+
+#principal {
+    width: 300px;
+    border: 1px solid #000;
+    height: 52px;
+}
+
+.secundario {
+    border: 1px solid #000;
+    height: 20px;
+    width: 94px;
+    display: block;
+    float: left;
+    background-color: aqua;
+    margin: 2px;
+}

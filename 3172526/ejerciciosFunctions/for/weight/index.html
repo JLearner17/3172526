@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>    
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+    <title>weight-for</title>
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="row" id="row">
+            <div class="col" id="col">
+                <div class="mb-3">
+                    <label for="mass" class="form-label">Object Mass (kg)</label>
+                    <input type="number" class="form-control" id="mass" placeholder="Enter object mass">
+                </div>
+                <div class="alert alert-primary" id="alert" role="alert"></div>
+                <button id="btn" class="btn btn-primary" onclick="calcWeights()">Calculate Weights</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

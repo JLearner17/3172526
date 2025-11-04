@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="js/inertia.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inertia</title>
+</head>
+<body>
+    <header class="text-center">
+        <h1>Inertia calculator</h1>
+    </header>
+    <hr>
+    <div class="container">
+        <div class="row" id="row">
+            <div class="col" id="col">
+                <div class="mb-3">
+					<label for="mass" class="form-label">Mass</label>
+					<input type="number" class="form-control" id="mass" placeholder="Enter a mass">
+				</div>
+				<div id="result" class="alert alert-primary" role="alert">Inertia:</div>
+                <button id="btn" class="btn btn-primary" onClick="operation()">Calcular</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

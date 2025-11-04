@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <title>Reaction force</title>
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="row" id="row">
+            <div class="col" id="col">
+                <div class="mb-3">
+                    <label for="force" class="form-label">Force</label>
+                    <input type="number" id="force" class="form-control">
+                </div>
+                <div class="mb-3" id="newForce"></div>
+                <div class="alert alert-primary" id="alert" role="alert"></div>
+                <button id="btn" class="btn btn-primary" onclick="readForce()">Leer fuerza</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/reaction.js"></script>
+</body>
+</html>

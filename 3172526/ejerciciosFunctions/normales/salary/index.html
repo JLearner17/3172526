@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=, initial-scale=1.0">
+	<title>Salary</title>
+</head>
+<body>
+	<header>
+		<h1 class="mt-3 text-center">Salary Calculator</h1>
+	</header>
+	<div class="container" id="container">
+		<div class="row" id="row">
+			<div class="col" id="col">
+				<div class="mb-3">
+					<label for="daysWorked" class="form-label"">Days worked</label>
+					<input type="number" class="form-control" id="daysWorked" placeholder="Days worked">
+				</div>
+				<div class="mb-3">
+					<label for="dayValue" class="form-label">Day value</label>
+					<input type="number" class="form-control" id="dayValue" placeholder="Day value">
+				</div>
+				<div class="mb-3">
+					<label for="minimumWage">Minimum wage</label>
+					<input type="number" class="form-control" id="minimumWage" placeholder="Minimum wage">
+				</div>
+				<div id="result" class="alert alert-primary" role="alert"></div>
+				<button id="btn" class="btn btn-primary" onClick="operation()"u>Calcular</button>
+
+			</div>
+		</div>
+	</div>
+	<script src="js/salary.js"></script>
+</body>
+</html>
